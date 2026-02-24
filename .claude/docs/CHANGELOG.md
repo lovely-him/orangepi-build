@@ -9,6 +9,13 @@
 
 ---
 
+## 2026-02-24
+
+### 文档更新 (Documentation)
+- docs(orangepi): 添加 Orange Pi 3B (RK3566) 启动日志分析文档 (stage0-7 + 跨平台对比 + Q&A 笔记)
+
+---
+
 ## 2026-02-22
 
 ### 其他变更 (Others)
